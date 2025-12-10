@@ -1,0 +1,31 @@
+    .specialty-section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.specialty-title {
+  color: #1e3a8a;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.specialty-description {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  text-align: justify;
+  margin-bottom: 30px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #ff5a5f;
+}

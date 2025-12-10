@@ -1,0 +1,58 @@
+/* ProviderTemplate.css */
+
+.provider-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.provider-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.provider-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.provider-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  
+}
+
+.provider-info h3 {
+  font-size: 1.4rem;
+  color: #4fa3ff;
+}
+
+.provider-bio h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #4fa3ff;
+}
+
+.provider-bio p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .provider-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .provider-photo {
+    margin-bottom: 20px;
+  }
+}

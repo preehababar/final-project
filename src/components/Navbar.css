@@ -1,0 +1,133 @@
+/* Premium Medical-Themed Navbar */
+
+.navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 14px 0;
+}
+
+.navbar-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Styling */
+.logo {
+   font-size: 1.9rem;
+  font-weight: 700;
+  color: #0054a6;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: -0.5px;
+  margin-right: 350px;  /* <-- THIS LINE FIXES THE POSITION */
+}
+
+.logo:hover {
+  color: #0084ff;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 1.05rem;
+  color: #1b1b1b;
+  font-weight: 500;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+/* Underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background-color: #0084ff;
+  left: 0;
+  bottom: -6px;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #0084ff;
+}
+
+/* Hamburger Styling */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #0054a6;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+/* Animate to "X" */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    height: 100vh;
+    width: 250px;
+    background: #ffffff;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.1);
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    transition: 0.3s ease;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 1.3rem;
+    color: #0054a6;
+    font-weight: 600;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}

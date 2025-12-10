@@ -1,0 +1,75 @@
+/* src/pages/Contact.css */
+.contact-section {
+  font-family: Arial, sans-serif;
+  color: #1b1b1b;
+}
+
+.contact-section h2 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+.contact-card {
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.contact-card a:hover {
+  color: #4fa3ff;
+}
+
+.contact-form {
+  background: #ffffff;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form .form-control:focus {
+  border-color: #4fa3ff;
+  box-shadow: 0 0 8px rgba(79, 163, 255, 0.4);
+}
+
+.btn-primary {
+  background-color: #1e3a8a;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4fa3ff;
+  transform: scale(1.05);
+}
+
+/* Map container */
+.map-container {
+  width: 100%;
+  margin-top: 30px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .contact-card,
+  .contact-form {
+    margin-bottom: 30px;
+  }
+}
